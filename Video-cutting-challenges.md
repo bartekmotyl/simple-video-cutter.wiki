@@ -1,3 +1,5 @@
+⚠️  _Warning: this article applies to Simple Cutter Version 0.20 (and later)._ ⚠️  
+
 # Video cutting challenges
 This article explains why cutting (extracting) portions of a video file turns out not to be as simple as it seems. 
 
